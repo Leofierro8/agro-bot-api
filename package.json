@@ -1,0 +1,34 @@
+{
+  "name": "agro-bot-api",
+  "version": "1.0.0",
+  "description": "API REST para gestión agrícola con Node.js y Express",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "api",
+    "agricultura",
+    "bot"
+  ],
+  "author": "Tu Nombre",
+  "license": "MIT",
+  "dependencies": {
+    "@libsql/client": "^0.15.10",
+    "bcrypt": "^6.0.0",
+    "body-parser": "^1.20.2",
+    "cloudinary": "^2.7.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.0.1",
+    "multer-storage-cloudinary": "^4.0.0",
+    "uuid": "^11.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.3"
+  }
+}
